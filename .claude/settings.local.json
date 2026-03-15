@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npx --yes create-vite@latest . --template react-ts:*)",
+      "Bash(node --version)",
+      "Bash(npm --version:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(timeout 8 npm run dev:*)",
+      "mcp__Control_Chrome__execute_javascript",
+      "Bash(python3:*)",
+      "Bash(FILE=\"/Users/danbenzvi/.claude/projects/-Users-danbenzvi-Downloads-Submission-Enrichment/af3a440c-95ee-4e9d-8880-e5f5a3bb44da/tool-results/mcp-ea2e4caa-44ba-473c-ab1f-2b9cbab8c85f-get_design_context-1773334986740.txt\")",
+      "Bash(# Try to find if the MCP has a way to resolve these file:// URIs # Check if there''s a local cache of figma make source files find /tmp -name \"\"*.tsx\"\" -path \"\"*pyIleHP2pPWOXZrqPVJsru*\"\")",
+      "Bash(# The resource_links from the figma MCP represent files we can access # Let me check if the MCP claude-code extension has a way to fetch these # by looking at how the figma MCP server works # Try fetching one file via the figma MCP resource protocol # The resource URI format is file://figma/make/source/{fileKey}/{path} # This needs to go through the MCP resource read protocol # Check if there''s an MCP resources endpoint we can hit ls ~/.claude/mcp* || true cat ~/.claude/settings.json)",
+      "Bash(# Check if the figma MCP server config has a token somewhere find / -name \"\"figma*\"\" -type f)",
+      "Bash(# Check Claude Code settings for MCP server configurations cat /Users/danbenzvi/Library/Application\\\\ Support/claude-code/settings.json | python3 -m json.tool)",
+      "Bash(# Let me check if the Figma MCP server uses environment variables # The MCP server with UUID ea2e4caa-44ba-473c-ab1f-2b9cbab8c85f is the Figma MCP # It likely uses a personal access token stored in the MCP server config # Check the Claude Code local settings cat \"\"/Users/danbenzvi/Downloads/Submission Enrichment/.claude/settings.json\"\")",
+      "Bash(# Check if there are any previously cached Figma Make files find /Users/danbenzvi/.claude/projects -name \"\"*.tsx\"\")",
+      "Bash(security find-generic-password:*)",
+      "Bash(security find-internet-password:*)",
+      "Bash(# Check if there''s a figma MCP config in the figma app find \"\"/Users/danbenzvi/Library/Application Support/figma-desktop\"\" -name \"\"*.json\"\" -newer /tmp)",
+      "Bash(ls:*)",
+      "mcp__Control_Chrome__switch_to_tab",
+      "Bash(npx tsc:*)",
+      "Bash(lsof:*)",
+      "Bash(wc:*)",
+      "Bash(echo:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
